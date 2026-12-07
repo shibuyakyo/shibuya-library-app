@@ -107,6 +107,11 @@ Press <b>Undo</b> right after Use, or open the Uni folder button at the top and 
 In our <a href="https://discord.gg/xD5GGjC57c">Discord</a>.
 </details>
 
+## License
+
+All rights reserved. Free to use; copying and redistribution are not allowed. See [LICENSE](LICENSE).
+Download Shibuya Library only from the [Releases](https://github.com/shibuyakyo/shibuya-library-app/releases/latest) page.
+
 ---
 
 <sub>Shibuya Library is a fan project, not affiliated with HoYoverse.</sub>

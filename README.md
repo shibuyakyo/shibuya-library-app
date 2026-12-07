@@ -107,6 +107,11 @@
 В нашем <a href="https://discord.gg/xD5GGjC57c">Discord</a>.
 </details>
 
+## Лицензия
+
+Все права защищены. Пользоваться бесплатно, копировать и распространять — нельзя. Подробнее — в [LICENSE](LICENSE).
+Скачивайте Shibuya Library только со страницы [Releases](https://github.com/shibuyakyo/shibuya-library-app/releases/latest).
+
 ---
 
 <sub>Shibuya Library — фанатский проект, не связан с HoYoverse.</sub>
