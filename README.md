@@ -109,8 +109,9 @@
 
 ## Лицензия
 
-Все права защищены. Пользоваться бесплатно, копировать и распространять — нельзя. Подробнее — в [LICENSE](LICENSE).
-Скачивайте Shibuya Library только со страницы [Releases](https://github.com/shibuyakyo/shibuya-library-app/releases/latest).
+Все права защищены. Shibuya Library бесплатна для личного использования. Делиться ею можно: ссылкой на эту страницу или неизменённым установщиком — с указанием автора (shibuyakyo) и ссылкой сюда. Нельзя копировать или изменять программу и выдавать её за свою. Подробнее — в [LICENSE](LICENSE).
+
+Свежая версия всегда на странице [Releases](https://github.com/shibuyakyo/shibuya-library-app/releases/latest).
 
 ---
 

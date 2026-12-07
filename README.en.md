@@ -109,8 +109,9 @@ In our <a href="https://discord.gg/xD5GGjC57c">Discord</a>.
 
 ## License
 
-All rights reserved. Free to use; copying and redistribution are not allowed. See [LICENSE](LICENSE).
-Download Shibuya Library only from the [Releases](https://github.com/shibuyakyo/shibuya-library-app/releases/latest) page.
+All rights reserved. Shibuya Library is free for personal use. You may share it: a link to this page, or the unmodified installer with credit to the author (shibuyakyo) and a link here. You may not copy or modify the app or claim it as your own. See [LICENSE](LICENSE).
+
+The latest version is always on the [Releases](https://github.com/shibuyakyo/shibuya-library-app/releases/latest) page.
 
 ---
 
